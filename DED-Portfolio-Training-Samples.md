@@ -1,3 +1,9 @@
+# Table of Contents
+1. [ Title ](-Title-)
+2. [ Documentation ](-Documentation-)
+
+
+
 # Title of Training
 ## Subtitle of Training
 Documentation details
