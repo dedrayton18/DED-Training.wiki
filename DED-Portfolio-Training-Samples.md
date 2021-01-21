@@ -6,4 +6,3 @@ Documentation details
 --- | --- | ---
 | Col1 text | Col2 text| Col3 text | 
 
-https://github.com/dedrayton18/DED-Training/blob/main/TW%20image.htm
