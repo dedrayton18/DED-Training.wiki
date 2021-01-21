@@ -8,4 +8,4 @@ Documentation details
 
 ![this is me](https://github.com/dedrayton18/DED-Training/blob/main/TW%20image%202.jpeg)
 
-[darryldrayton18@yahoo.com](mailtodarryldrayton18@yahoo.com)
+[darryldrayton18@yahoo.com](mailto:darryldrayton18@yahoo.com)
